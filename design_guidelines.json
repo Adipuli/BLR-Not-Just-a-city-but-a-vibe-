@@ -1,0 +1,121 @@
+{
+  "theme": "light",
+  "archetype": "Organic & Earthy",
+  "colors": {
+    "background": "#F7F5F0",
+    "foreground": "#121413",
+    "primary": "#2E5C31",
+    "primary_foreground": "#FFFFFF",
+    "accent": "#B6FF60",
+    "accent_foreground": "#121413",
+    "muted": "#EBE8E0",
+    "muted_foreground": "#5C5E5C",
+    "border": "#E3DED1"
+  },
+  "typography": {
+    "font_family_headings": "Outfit, sans-serif",
+    "font_family_body": "Plus Jakarta Sans, sans-serif",
+    "font_weights": {
+      "headings": [400, 500, 700],
+      "body": [400, 500]
+    },
+    "hierarchy": {
+      "h1": "text-5xl sm:text-6xl lg:text-7xl tracking-tighter leading-none font-bold",
+      "h2": "text-4xl sm:text-5xl tracking-tight leading-none font-semibold",
+      "h3": "text-2xl sm:text-3xl tracking-tight font-medium",
+      "body": "text-base sm:text-lg leading-relaxed text-muted-foreground",
+      "overline": "text-sm uppercase tracking-[0.2em] font-bold text-primary"
+    }
+  },
+  "spacing_and_layout": {
+    "generous_spacing": true,
+    "grid_system": "Bento Grid Mode A (Tetris) for Places/Startup cards with generous gaps",
+    "container_padding": "px-6 md:px-12 lg:px-24",
+    "section_spacing": "py-24 md:py-32 lg:py-48"
+  },
+  "motion_and_interactions": {
+    "scroll_library": "lenis",
+    "animation_library": "framer-motion",
+    "parallax_intensity": "medium",
+    "hover_effects": "Subtle scale up (scale-105) for images inside overflow-hidden containers with duration-500 ease-out.",
+    "hero_split": "On scroll down, use framer-motion useScroll to translate left-half-image -100vw and right-half-image +100vw, unmasking the story text underneath."
+  },
+  "components": {
+    "buttons": "Rounded-full, solid background (black or primary green), on hover slight scale up and background color shifts to neon accent.",
+    "cards": "Minimalist borders (1px solid #E3DED1), no heavy drop shadows. Internal padding p-8. Image zoom on hover.",
+    "icons": "lucide-react, 1.5 stroke width, subtle and minimalist"
+  },
+  "sections_and_composition": [
+    {
+      "name": "Hero Section",
+      "composition": "Fullscreen 100vh fixed/sticky setup. Left and Right halves of the lush green image split horizontally on scroll. Hero Text overlays the initial view: 'Bangalore — Where Ideas Grow'.",
+      "image_url": "https://images.pexels.com/photos/31585266/pexels-photo-31585266.jpeg"
+    },
+    {
+      "name": "Chapter 1: Weather",
+      "composition": "Soft parallax background or subtle fade-up text. Huge elegant typography. 'Not too hot. Not too cold. Just right.'",
+      "image_url": "https://images.unsplash.com/photo-1702218126435-27ca87e24ee2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwxfHxjdWJib24lMjBwYXJrJTIwYmFuZ2Fsb3JlfGVufDB8fHx8MTc3Njg2OTM5N3ww&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "name": "Chapter 2: People & Culture",
+      "composition": "Asymmetric layout showing diverse scenes, street cafes. 'From every corner of India, one city.'",
+      "image_url": "https://images.pexels.com/photos/37174216/pexels-photo-37174216.jpeg"
+    },
+    {
+      "name": "Chapter 3: Startup Hub",
+      "composition": "Darker section (switch background to Deep Grey #121413, text to White) with neon green accents. Floating cards with glowing borders.",
+      "image_url": "https://images.pexels.com/photos/36665297/pexels-photo-36665297.jpeg"
+    },
+    {
+      "name": "Chapter 4: Traffic (Playful)",
+      "composition": "Horizontal scrolling text (marquee) of witty traffic puns. A playful image of scooters with slight parallax.",
+      "image_url": "https://images.unsplash.com/photo-1711358876889-ed28e5594e2f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxiYW5nYWxvcmUlMjB0cmFmZmljfGVufDB8fHx8MTc3Njg2OTM5N3ww&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "name": "Chapter 5: Places to Visit",
+      "composition": "Bento grid mode for different locations, hover interactions (image scale-up).",
+      "image_url": "https://images.pexels.com/photos/31633780/pexels-photo-31633780.jpeg"
+    },
+    {
+      "name": "Chapter 6: Homely Places & Footer",
+      "composition": "Warm, earthy layout with food imagery. 'Some places don't feel like locations... they feel like home.' fading out gently to the footer.",
+      "image_url": "https://images.pexels.com/photos/9619560/pexels-photo-9619560.jpeg"
+    }
+  ],
+  "image_urls": {
+    "hero_nature": {
+      "url": "https://images.pexels.com/photos/31585266/pexels-photo-31585266.jpeg",
+      "description": "Lush green tree canopy path, ideal for the hero split animation"
+    },
+    "culture_cafe": {
+      "url": "https://images.pexels.com/photos/37174216/pexels-photo-37174216.jpeg",
+      "description": "Chai on a yellow table outdoors in Bangalore"
+    },
+    "startup_tech": {
+      "url": "https://images.pexels.com/photos/36665297/pexels-photo-36665297.jpeg",
+      "description": "Modern office building reflecting sunset"
+    },
+    "traffic_scooters": {
+      "url": "https://images.unsplash.com/photo-1711358876889-ed28e5594e2f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxiYW5nYWxvcmUlMjB0cmFmZmljfGVufDB8fHx8MTc3Njg2OTM5N3ww&ixlib=rb-4.1.0&q=85",
+      "description": "Scooters navigating traffic"
+    },
+    "food_dosa": {
+      "url": "https://images.pexels.com/photos/9619560/pexels-photo-9619560.jpeg",
+      "description": "Authentic dosa and filter coffee"
+    },
+    "places_park": {
+      "url": "https://images.pexels.com/photos/31633780/pexels-photo-31633780.jpeg",
+      "description": "Blooming trees in Cubbon Park"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Install framer-motion and lenis for smooth scrolling.",
+    "For the hero split animation: use a fixed or sticky wrapper with 100vh. Inside, have two halves of the image (clip-path or two divs side-by-side). Use Framer Motion useScroll to translate the left half to -100vw and right half to 100vw as the user scrolls, revealing the main content beneath.",
+    "Do NOT use 'Inter' or 'Space Grotesk' fonts. Import and use 'Outfit' for headings and 'Plus Jakarta Sans' for body from Google Fonts.",
+    "For the Startup IT Hub section, invert the colors (dark background, light text, subtle neon green borders) to give it a tech feel.",
+    "Use data-testid on all interactive elements.",
+    "Maintain generous spacing (py-24 or py-32 for main sections).",
+    "Avoid standard Bootstrap grids; use asymmetric CSS grids or Flexbox for an editorial storytelling feel.",
+    "For the traffic section, add a funny fast-moving marquee or horizontal scroll with the traffic puns."
+  ]
+}
